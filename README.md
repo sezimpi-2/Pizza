@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # pizza_sezim
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Pizza_sezim
+>>>>>>> 28dd4fa67ff27227a3b6db3e9c41daf9005e6511
